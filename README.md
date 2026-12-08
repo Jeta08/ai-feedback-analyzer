@@ -21,6 +21,7 @@ The AI Customer Feedback Analyzer is an AI-powered service designed to help busi
 - Docker
 - Docker Hub
 - GitHub
+- Railway
 
 ### Safety and Privacy
 
@@ -44,7 +45,7 @@ https://hub.docker.com/r/jetarecica/feedback-analyzer
 
 ### Public URL
 
-To be added after cloud deployment.
+https://feedback-analyzer-production-95c74ea5.up.railway.app/
 
 ### Limitations
 
@@ -52,4 +53,6 @@ The model is designed for English-language text and classifies feedback as posit
 
 ### CONTRIBUTIONS
 
-To be completed with the names and actual contributions of each group member.
+Jeta Recica - Python development, Hugging Face model integration, Gradio interface, Docker image creation and cloud deployment through Railway.
+Alena Blakaj - AI model research, sentiment analysis testing, accuracy evaluation, safety and privacy testing, and documentation of model limitations.
+Tuana Haskuka - GitHub documentation, research on the problem and target audience, PowerPoint preparation, system architecture explanation and public website testing.
